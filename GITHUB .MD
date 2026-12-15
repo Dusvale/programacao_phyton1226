@@ -18,3 +18,7 @@ git push --set-upstream origin nomedabranch
 <!-- depois use só: git push -->
 
 ## SAIR DA BRANCH
+
+## VERIFICANDO CREDENCIAS DO WINDOWS
+No inicir do Windows digite " credenciais"
+clique em "Gerenciador de credenciais"
